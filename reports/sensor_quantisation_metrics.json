@@ -1,0 +1,115 @@
+{
+  "threshold": 0.5,
+  "test_recordings": 125,
+  "calibration_recordings": 514,
+  "calibration_class_counts": {
+    "non_fall": 374,
+    "fall": 140
+  },
+  "keras_metrics": {
+    "accuracy": 0.968,
+    "precision": 0.90625,
+    "fall_recall": 0.9666666666666667,
+    "f1_score": 0.9354838709677419,
+    "specificity": 0.968421052631579,
+    "roc_auc": 0.9915789473684211,
+    "confusion_matrix": {
+      "labels": [
+        "NON-FALL",
+        "FALL"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          92,
+          3
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "true_negative": 92,
+      "false_positive": 3,
+      "false_negative": 1,
+      "true_positive": 29
+    }
+  },
+  "tflite_metrics": {
+    "accuracy": 0.968,
+    "precision": 0.90625,
+    "fall_recall": 0.9666666666666667,
+    "f1_score": 0.9354838709677419,
+    "specificity": 0.968421052631579,
+    "roc_auc": 0.991578947368421,
+    "confusion_matrix": {
+      "labels": [
+        "NON-FALL",
+        "FALL"
+      ],
+      "rows_true_columns_predicted": [
+        [
+          92,
+          3
+        ],
+        [
+          1,
+          29
+        ]
+      ],
+      "true_negative": 92,
+      "false_positive": 3,
+      "false_negative": 1,
+      "true_positive": 29
+    }
+  },
+  "metric_differences_tflite_minus_keras": {
+    "accuracy": 0.0,
+    "precision": 0.0,
+    "fall_recall": 0.0,
+    "f1_score": 0.0,
+    "specificity": 0.0,
+    "roc_auc": 0.0
+  },
+  "keras_model_size_bytes": 159409,
+  "tflite_model_size_bytes": 20856,
+  "size_reduction_bytes": 138553,
+  "size_reduction_percent": 86.91667346260249,
+  "input_shape": [
+    1,
+    3000,
+    3
+  ],
+  "input_dtype": "int8",
+  "output_shape": [
+    1,
+    1
+  ],
+  "output_dtype": "int8",
+  "input_scale": 0.07556993514299393,
+  "input_zero_point": 0,
+  "output_scale": 0.00390625,
+  "output_zero_point": -128,
+  "int8_threshold_code_at_0_5": 0,
+  "model_sha256_before_conversion": "0abc496b9117e0851d219a7283e79209d45fa30da9ea6ddeb150db549c49e432",
+  "model_sha256_after_conversion": "0abc496b9117e0851d219a7283e79209d45fa30da9ea6ddeb150db549c49e432",
+  "best_checkpoint": {
+    "best_epoch": 25,
+    "best_validation_loss": 0.09514004737138748,
+    "weights_match_best_checkpoint": true
+  },
+  "operators": [
+    "CONV_2D",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "LOGISTIC",
+    "MAX_POOL_2D",
+    "MEAN",
+    "RESHAPE"
+  ],
+  "tensor_dtype_counts": {
+    "int8": 25,
+    "int32": 12
+  },
+  "conversion_ops": "TFLITE_BUILTINS_INT8 only",
+  "model_path": "models\\sensor\\fallguard_sensor_int8.tflite"
+}

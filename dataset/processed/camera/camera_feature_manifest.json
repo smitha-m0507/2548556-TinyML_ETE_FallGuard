@@ -1,0 +1,193 @@
+{
+  "target_fps": 10.0,
+  "visibility_threshold": 0.5,
+  "stability_window": 5,
+  "fixed_max_frames": 540,
+  "feature_names": [
+    "left_shoulder_x_norm",
+    "left_shoulder_y_norm",
+    "left_shoulder_visibility",
+    "right_shoulder_x_norm",
+    "right_shoulder_y_norm",
+    "right_shoulder_visibility",
+    "left_hip_x_norm",
+    "left_hip_y_norm",
+    "left_hip_visibility",
+    "right_hip_x_norm",
+    "right_hip_y_norm",
+    "right_hip_visibility",
+    "left_knee_x_norm",
+    "left_knee_y_norm",
+    "left_knee_visibility",
+    "right_knee_x_norm",
+    "right_knee_y_norm",
+    "right_knee_visibility",
+    "left_ankle_x_norm",
+    "left_ankle_y_norm",
+    "left_ankle_visibility",
+    "right_ankle_x_norm",
+    "right_ankle_y_norm",
+    "right_ankle_visibility",
+    "body_vertical_position",
+    "body_vertical_displacement",
+    "body_tilt_degrees",
+    "hip_trajectory_x",
+    "hip_trajectory_y",
+    "joint_velocity_mean",
+    "body_horizontal_velocity",
+    "body_vertical_velocity",
+    "landmark_stability",
+    "sudden_body_position_change",
+    "mean_landmark_visibility",
+    "pose_present",
+    "left_shoulder_joint_velocity",
+    "right_shoulder_joint_velocity",
+    "left_hip_joint_velocity",
+    "right_hip_joint_velocity",
+    "left_knee_joint_velocity",
+    "right_knee_joint_velocity",
+    "left_ankle_joint_velocity",
+    "right_ankle_joint_velocity",
+    "left_shoulder_stability",
+    "right_shoulder_stability",
+    "left_hip_stability",
+    "right_hip_stability",
+    "left_knee_stability",
+    "right_knee_stability",
+    "left_ankle_stability",
+    "right_ankle_stability"
+  ],
+  "landmark_names": [
+    "left_shoulder",
+    "right_shoulder",
+    "left_hip",
+    "right_hip",
+    "left_knee",
+    "right_knee",
+    "left_ankle",
+    "right_ankle"
+  ],
+  "landmark_ids": [
+    11,
+    12,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28
+  ],
+  "label_mapping": {
+    "ADL": 0,
+    "FALL": 1
+  },
+  "participant_ids": "unavailable",
+  "participant_split_claim": "not available",
+  "pose_model": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\models\\camera\\pose_landmarker_lite.task",
+  "summary": {
+    "recording_count": 11,
+    "label_counts": {
+      "ADL": 8,
+      "FALL": 3
+    },
+    "sampled_frames": 5468,
+    "frame_count_range": [
+      410,
+      525
+    ],
+    "pose_detected_frames": 2707,
+    "pose_detection_rate": 0.49506217995610824,
+    "mean_visible_landmarks": 3.511022877513233,
+    "mean_landmark_visibility": 0.8694934357296337
+  },
+  "recordings": [
+    {
+      "recording_id": "ADL-bending_",
+      "activity": "bending",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 505,
+      "pose_detection_rate": 0.5227722772277228
+    },
+    {
+      "recording_id": "ADL-climbing stairs (down)_",
+      "activity": "climbing stairs (down)",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 524,
+      "pose_detection_rate": 0.5248091603053435
+    },
+    {
+      "recording_id": "ADL-Climbing stairs (up)_",
+      "activity": "Climbing stairs (up)",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 501,
+      "pose_detection_rate": 0.5149700598802395
+    },
+    {
+      "recording_id": "ADL-hopping_",
+      "activity": "hopping",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 505,
+      "pose_detection_rate": 0.5148514851485149
+    },
+    {
+      "recording_id": "ADL-Jogging_",
+      "activity": "Jogging",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 410,
+      "pose_detection_rate": 0.3926829268292683
+    },
+    {
+      "recording_id": "ADL-Lying down and getting up from a bed_",
+      "activity": "Lying down and getting up from a bed",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 516,
+      "pose_detection_rate": 0.5213178294573644
+    },
+    {
+      "recording_id": "ADL-sitting down (and up) on (from) a chair_",
+      "activity": "sitting down (and up) on (from) a chair",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 505,
+      "pose_detection_rate": 0.5069306930693069
+    },
+    {
+      "recording_id": "ADL-Walking_",
+      "activity": "Walking",
+      "label": 0,
+      "label_name": "ADL",
+      "sampled_frame_count": 508,
+      "pose_detection_rate": 0.5137795275590551
+    },
+    {
+      "recording_id": "FALL-Backwards_",
+      "activity": "Backwards",
+      "label": 1,
+      "label_name": "FALL",
+      "sampled_frame_count": 464,
+      "pose_detection_rate": 0.47198275862068967
+    },
+    {
+      "recording_id": "FALL-Forward_",
+      "activity": "Forward",
+      "label": 1,
+      "label_name": "FALL",
+      "sampled_frame_count": 525,
+      "pose_detection_rate": 0.5047619047619047
+    },
+    {
+      "recording_id": "FALL-Lateral_",
+      "activity": "Lateral",
+      "label": 1,
+      "label_name": "FALL",
+      "sampled_frame_count": 505,
+      "pose_detection_rate": 0.43366336633663366
+    }
+  ]
+}

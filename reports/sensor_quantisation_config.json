@@ -1,0 +1,81 @@
+{
+  "converter": "TensorFlow Lite Converter",
+  "optimization": "tf.lite.Optimize.DEFAULT",
+  "supported_ops": [
+    "TFLITE_BUILTINS_INT8"
+  ],
+  "inference_input_type": "int8",
+  "inference_output_type": "int8",
+  "representative_dataset": {
+    "source": "dataset/processed/sensor_umafall/train.npz",
+    "recordings_used": 514,
+    "class_counts": {
+      "non_fall": 374,
+      "fall": 140
+    },
+    "preprocessed_inputs_used_without_reprocessing": true,
+    "normalization": {
+      "mean": [
+        -0.03499843552708626,
+        0.19675111770629883,
+        -0.01704580709338188
+      ],
+      "standard_deviation": [
+        0.41511839628219604,
+        0.8399909138679504,
+        0.4858238101005554
+      ],
+      "fitted_on": "train"
+    }
+  },
+  "input_tensor": {
+    "name": "serving_default_sensor_sequence:0",
+    "dtype": "int8",
+    "shape": [
+      1,
+      3000,
+      3
+    ],
+    "scale": 0.07556993514299393,
+    "zero_point": 0
+  },
+  "output_tensor": {
+    "name": "StatefulPartitionedCall_1:0",
+    "dtype": "int8",
+    "shape": [
+      1,
+      1
+    ],
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "int8_threshold_code_at_0_5": 0,
+  "operators": [
+    "CONV_2D",
+    "EXPAND_DIMS",
+    "FULLY_CONNECTED",
+    "LOGISTIC",
+    "MAX_POOL_2D",
+    "MEAN",
+    "RESHAPE"
+  ],
+  "tensor_dtype_counts": {
+    "int8": 25,
+    "int32": 12
+  },
+  "best_checkpoint": {
+    "best_epoch": 25,
+    "best_validation_loss": 0.09514004737138748,
+    "weights_match_best_checkpoint": true
+  },
+  "keras_sha256": "0abc496b9117e0851d219a7283e79209d45fa30da9ea6ddeb150db549c49e432",
+  "model_input_shape": [
+    3000,
+    3
+  ],
+  "feature_names": [
+    "x_axis",
+    "y_axis",
+    "z_axis"
+  ]
+}

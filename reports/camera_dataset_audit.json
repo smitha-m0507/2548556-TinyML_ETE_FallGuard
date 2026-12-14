@@ -1,0 +1,1035 @@
+{
+  "audit": {
+    "opencv_version": "5.0.0",
+    "video_count": 11,
+    "folder_counts": {
+      "ADL": 8,
+      "FALL": 3
+    },
+    "format_counts": {
+      ".mp4": 11
+    },
+    "total_size_bytes": 89325985,
+    "duration_min_seconds": 41.04104104104104,
+    "duration_max_seconds": 52.552552552552555,
+    "frame_count_min": 1230,
+    "frame_count_max": 1575,
+    "fps_values": [
+      29.97
+    ],
+    "dimensions": [
+      {
+        "width": 854,
+        "height": 480
+      }
+    ],
+    "unreadable_videos": [],
+    "frame_count_mismatches": [],
+    "duplicate_video_groups": [],
+    "videos": [
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-bending_.mp4",
+        "name": "ADL-bending_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 7379637,
+        "sha256": "d5141ab72e1099c79eb96a1b25cbc3201e3d578ca942946812fbfa127337b527",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1515,
+        "decoded_frame_count": 1515,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.550550550550554,
+        "decoded_dimensions": {
+          "854x480": 1515
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-climbing stairs (down)_.mp4",
+        "name": "ADL-climbing stairs (down)_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 10660654,
+        "sha256": "70135016cc90b7e5e8f3e1343e27074370e9722ea3ad81917348f60c29f47e2c",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1571,
+        "decoded_frame_count": 1571,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 52.419085752419086,
+        "decoded_dimensions": {
+          "854x480": 1571
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-Climbing stairs (up)_.mp4",
+        "name": "ADL-Climbing stairs (up)_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 9927784,
+        "sha256": "a937c794d865bf68b9b1ef6aa8d6fcc8defde7a49309f2ab9b2dd00106a68188",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1502,
+        "decoded_frame_count": 1502,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.116783450116785,
+        "decoded_dimensions": {
+          "854x480": 1502
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-hopping_.mp4",
+        "name": "ADL-hopping_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 8282673,
+        "sha256": "f6b08a08d375730bbb23bc3cec2e083666a11345be7fdd9fb0a2573b66469644",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1513,
+        "decoded_frame_count": 1513,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.483817150483816,
+        "decoded_dimensions": {
+          "854x480": 1513
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-Jogging_.mp4",
+        "name": "ADL-Jogging_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 10570819,
+        "sha256": "b5ea1ad9cadec22a44844a91f033dc5dfe1cf17b0c4de2c992447e9cfdd768e1",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1230,
+        "decoded_frame_count": 1230,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 41.04104104104104,
+        "decoded_dimensions": {
+          "854x480": 1230
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-Lying down and getting up from a bed_.mp4",
+        "name": "ADL-Lying down and getting up from a bed_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 7681480,
+        "sha256": "1cb6eabcb02039326d4994fe21d48e063ea1bc059b85237c68fd76f459c43af6",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1547,
+        "decoded_frame_count": 1547,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 51.618284951618286,
+        "decoded_dimensions": {
+          "854x480": 1547
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-sitting down (and up) on (from) a chair_.mp4",
+        "name": "ADL-sitting down (and up) on (from) a chair_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 6617603,
+        "sha256": "9ef28de0aa4c245ab34197307876ad024c55766497972d1174149ebbe72c3399",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1514,
+        "decoded_frame_count": 1514,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.517183850517185,
+        "decoded_dimensions": {
+          "854x480": 1514
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_ADL\\ADL-Walking_.mp4",
+        "name": "ADL-Walking_.mp4",
+        "label_folder": "ADL",
+        "format": ".mp4",
+        "size_bytes": 8910237,
+        "sha256": "0a37ff702429c733643e717d620f7812e5caf432dd263ae6750250e80afb8e2c",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1522,
+        "decoded_frame_count": 1522,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.784117450784116,
+        "decoded_dimensions": {
+          "854x480": 1522
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_FALL\\FALL-Backwards_.mp4",
+        "name": "FALL-Backwards_.mp4",
+        "label_folder": "FALL",
+        "format": ".mp4",
+        "size_bytes": 6217512,
+        "sha256": "33b3e27a2a753d6245cd0e16eccc8b237b78f32fe92ed5f8a5df894a346bac82",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1390,
+        "decoded_frame_count": 1390,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 46.37971304637971,
+        "decoded_dimensions": {
+          "854x480": 1390
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_FALL\\FALL-Forward_.mp4",
+        "name": "FALL-Forward_.mp4",
+        "label_folder": "FALL",
+        "format": ".mp4",
+        "size_bytes": 6838442,
+        "sha256": "c3e273c0ff8fcf79cc6166251ec46ff01be0d4972131d6aa2da338da3a058aed",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1575,
+        "decoded_frame_count": 1575,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 52.552552552552555,
+        "decoded_dimensions": {
+          "854x480": 1575
+        },
+        "readable": true,
+        "frame_count_matches": true
+      },
+      {
+        "path": "C:\\Users\\Admin\\OneDrive\\Desktop\\FallGuard\\dataset\\raw\\videos_FALL\\FALL-Lateral_.mp4",
+        "name": "FALL-Lateral_.mp4",
+        "label_folder": "FALL",
+        "format": ".mp4",
+        "size_bytes": 6239144,
+        "sha256": "b3556df094b9d933f3478b5d9365222c565254ce5081a475d860fbae7a044ffa",
+        "opened": true,
+        "fps": 29.97,
+        "reported_frame_count": 1513,
+        "decoded_frame_count": 1513,
+        "width": 854,
+        "height": 480,
+        "duration_seconds": 50.483817150483816,
+        "decoded_dimensions": {
+          "854x480": 1513
+        },
+        "readable": true,
+        "frame_count_matches": true
+      }
+    ]
+  },
+  "pose": {
+    "model_path": "C:\\Users\\Admin\\.copilot\\session-state\\0dcb5e17-a4ad-479f-8df8-3eb3af297309\\files\\pose_landmarker_lite.task",
+    "model_size_bytes": 5777746,
+    "representative_videos": 6,
+    "sampled_frames": 60,
+    "pose_detected_frames": 39,
+    "overall_pose_detection_rate": 0.65,
+    "critical_landmark_visibility_mean": 0.821921536573567,
+    "visibility_by_landmark": {
+      "left_shoulder": {
+        "mean": 0.9989474140680753,
+        "frame_count": 39,
+        "visible_frame_count": 39
+      },
+      "right_shoulder": {
+        "mean": 0.9994755647121332,
+        "frame_count": 39,
+        "visible_frame_count": 39
+      },
+      "left_hip": {
+        "mean": 0.9976494755500402,
+        "frame_count": 39,
+        "visible_frame_count": 39
+      },
+      "right_hip": {
+        "mean": 0.9975993419304873,
+        "frame_count": 39,
+        "visible_frame_count": 39
+      },
+      "left_knee": {
+        "mean": 0.6709226375589004,
+        "frame_count": 39,
+        "visible_frame_count": 26
+      },
+      "right_knee": {
+        "mean": 0.6372471777483438,
+        "frame_count": 39,
+        "visible_frame_count": 23
+      },
+      "left_ankle": {
+        "mean": 0.656051921682098,
+        "frame_count": 39,
+        "visible_frame_count": 28
+      },
+      "right_ankle": {
+        "mean": 0.6174787593384584,
+        "frame_count": 39,
+        "visible_frame_count": 26
+      }
+    },
+    "consecutive_keypoint_displacement_mean_normalized": 0.09754403944418717,
+    "results": [
+      {
+        "filename": "ADL-bending_.mp4",
+        "label_folder": "ADL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 8,
+        "pose_detection_rate": 0.8,
+        "poses_seen": 9,
+        "critical_landmark_visibility_mean": 0.8897042206663173,
+        "critical_landmark_visibility_min": 0.01498441956937313,
+        "consecutive_keypoint_displacement_mean_normalized": 0.05535655569630243,
+        "frames": [
+          {
+            "frame": 303,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999931812286377,
+              "right_shoulder": 0.9999756813049316,
+              "left_hip": 0.9990763664245605,
+              "right_hip": 0.9995666146278381,
+              "left_knee": 0.7661268711090088,
+              "right_knee": 0.9068710207939148,
+              "left_ankle": 0.5510810017585754,
+              "right_ankle": 0.8865314722061157
+            }
+          },
+          {
+            "frame": 404,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999476671218872,
+              "right_shoulder": 0.9999276399612427,
+              "left_hip": 0.9995589852333069,
+              "right_hip": 0.9994969367980957,
+              "left_knee": 0.9842276573181152,
+              "right_knee": 0.9834258556365967,
+              "left_ankle": 0.9773131608963013,
+              "right_ankle": 0.9786555767059326
+            }
+          },
+          {
+            "frame": 505,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999913215637207,
+              "right_shoulder": 0.9998102784156799,
+              "left_hip": 0.9996064305305481,
+              "right_hip": 0.9993689656257629,
+              "left_knee": 0.9938933253288269,
+              "right_knee": 0.9896710515022278,
+              "left_ankle": 0.9844957590103149,
+              "right_ankle": 0.9779776334762573
+            }
+          },
+          {
+            "frame": 606,
+            "detected_poses": 2,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998124241828918,
+              "right_shoulder": 0.9997140765190125,
+              "left_hip": 0.9999991655349731,
+              "right_hip": 0.9999992847442627,
+              "left_knee": 0.39269471168518066,
+              "right_knee": 0.39308106899261475,
+              "left_ankle": 0.5679029822349548,
+              "right_ankle": 0.668310821056366
+            }
+          },
+          {
+            "frame": 707,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999167919158936,
+              "right_shoulder": 0.9998461008071899,
+              "left_hip": 0.9997748732566833,
+              "right_hip": 0.9997316002845764,
+              "left_knee": 0.9900886416435242,
+              "right_knee": 0.9903544187545776,
+              "left_ankle": 0.9838603734970093,
+              "right_ankle": 0.9861736297607422
+            }
+          },
+          {
+            "frame": 808,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998898506164551,
+              "right_shoulder": 0.9998083710670471,
+              "left_hip": 0.9994528889656067,
+              "right_hip": 0.9993652701377869,
+              "left_knee": 0.9907147884368896,
+              "right_knee": 0.9911511540412903,
+              "left_ankle": 0.981153130531311,
+              "right_ankle": 0.9856793284416199
+            }
+          },
+          {
+            "frame": 909,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998865127563477,
+              "right_shoulder": 0.9997850060462952,
+              "left_hip": 0.9995837807655334,
+              "right_hip": 0.999496579170227,
+              "left_knee": 0.988925039768219,
+              "right_knee": 0.9899898767471313,
+              "left_ankle": 0.9794917106628418,
+              "right_ankle": 0.9830760955810547
+            }
+          },
+          {
+            "frame": 1010,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999482274055481,
+              "right_shoulder": 0.9997180104255676,
+              "left_hip": 0.9780857563018799,
+              "right_hip": 0.980096161365509,
+              "left_knee": 0.05041366070508957,
+              "right_knee": 0.059937793761491776,
+              "left_ankle": 0.01498441956937313,
+              "right_ankle": 0.02319071814417839
+            }
+          },
+          {
+            "frame": 1111,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1212,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      },
+      {
+        "filename": "ADL-climbing stairs (down)_.mp4",
+        "label_folder": "ADL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 7,
+        "pose_detection_rate": 0.7,
+        "poses_seen": 8,
+        "critical_landmark_visibility_mean": 0.733866259721773,
+        "critical_landmark_visibility_min": 0.10430942475795746,
+        "consecutive_keypoint_displacement_mean_normalized": 0.06503352667205035,
+        "frames": [
+          {
+            "frame": 314,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9997133612632751,
+              "right_shoulder": 0.9994257688522339,
+              "left_hip": 0.9919400811195374,
+              "right_hip": 0.980709433555603,
+              "left_knee": 0.5788529515266418,
+              "right_knee": 0.21138803660869598,
+              "left_ankle": 0.45769447088241577,
+              "right_ankle": 0.18840935826301575
+            }
+          },
+          {
+            "frame": 419,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999456405639648,
+              "right_shoulder": 0.9998778104782104,
+              "left_hip": 0.9998584985733032,
+              "right_hip": 0.9996039271354675,
+              "left_knee": 0.7910104990005493,
+              "right_knee": 0.2666357159614563,
+              "left_ankle": 0.8019213080406189,
+              "right_ankle": 0.3333832025527954
+            }
+          },
+          {
+            "frame": 524,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999368190765381,
+              "right_shoulder": 0.9998621940612793,
+              "left_hip": 0.9997846484184265,
+              "right_hip": 0.9994179010391235,
+              "left_knee": 0.7824386954307556,
+              "right_knee": 0.24020884931087494,
+              "left_ankle": 0.7805055975914001,
+              "right_ankle": 0.2840087413787842
+            }
+          },
+          {
+            "frame": 628,
+            "detected_poses": 2,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999768733978271,
+              "right_shoulder": 0.9999147653579712,
+              "left_hip": 0.9997351765632629,
+              "right_hip": 0.9994363188743591,
+              "left_knee": 0.7646709084510803,
+              "right_knee": 0.28053364157676697,
+              "left_ankle": 0.6182377338409424,
+              "right_ankle": 0.2487575113773346
+            }
+          },
+          {
+            "frame": 733,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 838,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998672008514404,
+              "right_shoulder": 0.9997711777687073,
+              "left_hip": 0.9988889098167419,
+              "right_hip": 0.9986831545829773,
+              "left_knee": 0.6739904880523682,
+              "right_knee": 0.25179699063301086,
+              "left_ankle": 0.527042806148529,
+              "right_ankle": 0.22195595502853394
+            }
+          },
+          {
+            "frame": 943,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998218417167664,
+              "right_shoulder": 0.9989292025566101,
+              "left_hip": 0.9994341731071472,
+              "right_hip": 0.9982810020446777,
+              "left_knee": 0.5338612198829651,
+              "right_knee": 0.15997877717018127,
+              "left_ankle": 0.31109145283699036,
+              "right_ankle": 0.10430942475795746
+            }
+          },
+          {
+            "frame": 1047,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9997052550315857,
+              "right_shoulder": 0.9995964169502258,
+              "left_hip": 0.9998007416725159,
+              "right_hip": 0.999648928642273,
+              "left_knee": 0.8101303577423096,
+              "right_knee": 0.6364884376525879,
+              "left_ankle": 0.6862125396728516,
+              "right_ankle": 0.589427649974823
+            }
+          },
+          {
+            "frame": 1152,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1257,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      },
+      {
+        "filename": "ADL-Climbing stairs (up)_.mp4",
+        "label_folder": "ADL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 7,
+        "pose_detection_rate": 0.7,
+        "poses_seen": 8,
+        "critical_landmark_visibility_mean": 0.7007824617571065,
+        "critical_landmark_visibility_min": 0.04831411689519882,
+        "consecutive_keypoint_displacement_mean_normalized": 0.1288454828415221,
+        "frames": [
+          {
+            "frame": 300,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998393058776855,
+              "right_shoulder": 0.9998475313186646,
+              "left_hip": 0.9948254823684692,
+              "right_hip": 0.9958345890045166,
+              "left_knee": 0.08707360923290253,
+              "right_knee": 0.11821956932544708,
+              "left_ankle": 0.04831411689519882,
+              "right_ankle": 0.07929924875497818
+            }
+          },
+          {
+            "frame": 401,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998549222946167,
+              "right_shoulder": 0.9999552965164185,
+              "left_hip": 0.9990806579589844,
+              "right_hip": 0.9995529055595398,
+              "left_knee": 0.15898481011390686,
+              "right_knee": 0.36923691630363464,
+              "left_ankle": 0.09076421707868576,
+              "right_ankle": 0.28795239329338074
+            }
+          },
+          {
+            "frame": 501,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999538660049438,
+              "right_shoulder": 0.999980092048645,
+              "left_hip": 0.9996153116226196,
+              "right_hip": 0.9997755885124207,
+              "left_knee": 0.3007061779499054,
+              "right_knee": 0.5626189708709717,
+              "left_ankle": 0.2590191066265106,
+              "right_ankle": 0.5108351111412048
+            }
+          },
+          {
+            "frame": 601,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999773502349854,
+              "right_shoulder": 0.9999909400939941,
+              "left_hip": 0.9996405839920044,
+              "right_hip": 0.9997954964637756,
+              "left_knee": 0.42496946454048157,
+              "right_knee": 0.8433439135551453,
+              "left_ankle": 0.19732309877872467,
+              "right_ankle": 0.5353148579597473
+            }
+          },
+          {
+            "frame": 701,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9998699426651001,
+              "right_shoulder": 0.9999822378158569,
+              "left_hip": 0.9996030926704407,
+              "right_hip": 0.9998077750205994,
+              "left_knee": 0.19225870072841644,
+              "right_knee": 0.7631562948226929,
+              "left_ankle": 0.2912473976612091,
+              "right_ankle": 0.5530884861946106
+            }
+          },
+          {
+            "frame": 801,
+            "detected_poses": 2,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9973502159118652,
+              "right_shoulder": 0.9992945194244385,
+              "left_hip": 0.9936679005622864,
+              "right_hip": 0.9948463439941406,
+              "left_knee": 0.2515239119529724,
+              "right_knee": 0.2219451367855072,
+              "left_ankle": 0.14043770730495453,
+              "right_ankle": 0.08866967260837555
+            }
+          },
+          {
+            "frame": 901,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999860525131226,
+              "right_shoulder": 0.9999808073043823,
+              "left_hip": 0.9999386072158813,
+              "right_hip": 0.9999188184738159,
+              "left_knee": 0.9748303294181824,
+              "right_knee": 0.9856309294700623,
+              "left_ankle": 0.9597397446632385,
+              "right_ankle": 0.975547730922699
+            }
+          },
+          {
+            "frame": 1001,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1101,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1202,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      },
+      {
+        "filename": "FALL-Backwards_.mp4",
+        "label_folder": "FALL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 7,
+        "pose_detection_rate": 0.7,
+        "poses_seen": 8,
+        "critical_landmark_visibility_mean": 0.8350635841488838,
+        "critical_landmark_visibility_min": 0.20898161828517914,
+        "consecutive_keypoint_displacement_mean_normalized": 0.1219076792500952,
+        "frames": [
+          {
+            "frame": 278,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9997801184654236,
+              "right_shoulder": 0.9986026883125305,
+              "left_hip": 0.9992929697036743,
+              "right_hip": 0.9985274076461792,
+              "left_knee": 0.9040875434875488,
+              "right_knee": 0.20898161828517914,
+              "left_ankle": 0.8948814272880554,
+              "right_ankle": 0.3025088310241699
+            }
+          },
+          {
+            "frame": 371,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999357461929321,
+              "right_shoulder": 0.9990828037261963,
+              "left_hip": 0.9997586607933044,
+              "right_hip": 0.9993333220481873,
+              "left_knee": 0.9465039372444153,
+              "right_knee": 0.29285353422164917,
+              "left_ankle": 0.9628198146820068,
+              "right_ankle": 0.515880823135376
+            }
+          },
+          {
+            "frame": 463,
+            "detected_poses": 2,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9706919193267822,
+              "right_shoulder": 0.9972941279411316,
+              "left_hip": 0.9740980267524719,
+              "right_hip": 0.9833683371543884,
+              "left_knee": 0.31958988308906555,
+              "right_knee": 0.6894932985305786,
+              "left_ankle": 0.22302018105983734,
+              "right_ankle": 0.37274444103240967
+            }
+          },
+          {
+            "frame": 556,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999874830245972,
+              "right_shoulder": 0.9984170198440552,
+              "left_hip": 0.9997140765190125,
+              "right_hip": 0.998694121837616,
+              "left_knee": 0.9719074368476868,
+              "right_knee": 0.4866316020488739,
+              "left_ankle": 0.9889832139015198,
+              "right_ankle": 0.7470793128013611
+            }
+          },
+          {
+            "frame": 649,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999823570251465,
+              "right_shoulder": 0.9980765581130981,
+              "left_hip": 0.9997214674949646,
+              "right_hip": 0.9986491799354553,
+              "left_knee": 0.941734790802002,
+              "right_knee": 0.37739694118499756,
+              "left_ankle": 0.9721633791923523,
+              "right_ankle": 0.5963522791862488
+            }
+          },
+          {
+            "frame": 741,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999968409538269,
+              "right_shoulder": 0.9970692992210388,
+              "left_hip": 0.9996316432952881,
+              "right_hip": 0.9982611536979675,
+              "left_knee": 0.9436154365539551,
+              "right_knee": 0.418452650308609,
+              "left_ankle": 0.9712966084480286,
+              "right_ankle": 0.6319969296455383
+            }
+          },
+          {
+            "frame": 834,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999703168869019,
+              "right_shoulder": 0.9998626708984375,
+              "left_hip": 0.9998353719711304,
+              "right_hip": 0.9996649026870728,
+              "left_knee": 0.8889443874359131,
+              "right_knee": 0.6792142987251282,
+              "left_ankle": 0.9281272292137146,
+              "right_ankle": 0.67902672290802
+            }
+          },
+          {
+            "frame": 927,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1019,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1112,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      },
+      {
+        "filename": "FALL-Forward_.mp4",
+        "label_folder": "FALL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 5,
+        "pose_detection_rate": 0.5,
+        "poses_seen": 5,
+        "critical_landmark_visibility_mean": 0.8459457729011775,
+        "critical_landmark_visibility_min": 0.10320810973644257,
+        "consecutive_keypoint_displacement_mean_normalized": 0.1131927367573553,
+        "frames": [
+          {
+            "frame": 315,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 420,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 525,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 630,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9993793964385986,
+              "right_shoulder": 0.999850869178772,
+              "left_hip": 0.9984180927276611,
+              "right_hip": 0.9992469549179077,
+              "left_knee": 0.43224450945854187,
+              "right_knee": 0.9376002550125122,
+              "left_ankle": 0.6396273374557495,
+              "right_ankle": 0.949489176273346
+            }
+          },
+          {
+            "frame": 735,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999454915523529,
+              "right_shoulder": 0.9998775720596313,
+              "left_hip": 0.9988715052604675,
+              "right_hip": 0.9995237588882446,
+              "left_knee": 0.4629093408584595,
+              "right_knee": 0.9555371403694153,
+              "left_ankle": 0.6506710052490234,
+              "right_ankle": 0.959257960319519
+            }
+          },
+          {
+            "frame": 840,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999332845211029,
+              "right_shoulder": 0.9998157620429993,
+              "left_hip": 0.9987834095954895,
+              "right_hip": 0.9993021488189697,
+              "left_knee": 0.513017475605011,
+              "right_knee": 0.9465446472167969,
+              "left_ankle": 0.6877342462539673,
+              "right_ankle": 0.9565625786781311
+            }
+          },
+          {
+            "frame": 945,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9993818998336792,
+              "right_shoulder": 0.9999319314956665,
+              "left_hip": 0.9993220567703247,
+              "right_hip": 0.9997590184211731,
+              "left_knee": 0.49198928475379944,
+              "right_knee": 0.9759080410003662,
+              "left_ankle": 0.7796502709388733,
+              "right_ankle": 0.9895792603492737
+            }
+          },
+          {
+            "frame": 1050,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9993047714233398,
+              "right_shoulder": 0.9997108578681946,
+              "left_hip": 0.9953433871269226,
+              "right_hip": 0.9955856800079346,
+              "left_knee": 0.2773701548576355,
+              "right_knee": 0.8745214343070984,
+              "left_ankle": 0.10320810973644257,
+              "right_ankle": 0.2742118537425995
+            }
+          },
+          {
+            "frame": 1155,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1260,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      },
+      {
+        "filename": "FALL-Lateral_.mp4",
+        "label_folder": "FALL",
+        "sampled_frames": 10,
+        "pose_detected_frames": 5,
+        "pose_detection_rate": 0.5,
+        "poses_seen": 5,
+        "critical_landmark_visibility_mean": 0.9639182314276695,
+        "critical_landmark_visibility_min": 0.8884573578834534,
+        "consecutive_keypoint_displacement_mean_normalized": 0.10092825544779771,
+        "frames": [
+          {
+            "frame": 303,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 403,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 504,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9999533891677856,
+              "right_shoulder": 0.9998641014099121,
+              "left_hip": 0.9998396635055542,
+              "right_hip": 0.999799907207489,
+              "left_knee": 0.990511953830719,
+              "right_knee": 0.9922729730606079,
+              "left_ankle": 0.9884849190711975,
+              "right_ankle": 0.9916411638259888
+            }
+          },
+          {
+            "frame": 605,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999329686164856,
+              "right_shoulder": 0.9991601705551147,
+              "left_hip": 0.998918890953064,
+              "right_hip": 0.9987574815750122,
+              "left_knee": 0.8908211588859558,
+              "right_knee": 0.9462363123893738,
+              "left_ankle": 0.8920528292655945,
+              "right_ankle": 0.8990963101387024
+            }
+          },
+          {
+            "frame": 706,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.999634861946106,
+              "right_shoulder": 0.9995070695877075,
+              "left_hip": 0.9993337988853455,
+              "right_hip": 0.9992247819900513,
+              "left_knee": 0.9161144495010376,
+              "right_knee": 0.9549386501312256,
+              "left_ankle": 0.9069355726242065,
+              "right_ankle": 0.9185685515403748
+            }
+          },
+          {
+            "frame": 807,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9993213415145874,
+              "right_shoulder": 0.9991825222969055,
+              "left_hip": 0.9988018274307251,
+              "right_hip": 0.9985095858573914,
+              "left_knee": 0.9001172184944153,
+              "right_knee": 0.9431881904602051,
+              "left_ankle": 0.8949958086013794,
+              "right_ankle": 0.8884573578834534
+            }
+          },
+          {
+            "frame": 908,
+            "detected_poses": 1,
+            "critical_landmark_visibility": {
+              "left_shoulder": 0.9989604949951172,
+              "right_shoulder": 0.9992470741271973,
+              "left_hip": 0.9976925849914551,
+              "right_hip": 0.9977329969406128,
+              "left_knee": 0.8921170830726624,
+              "right_knee": 0.9572039246559143,
+              "left_ankle": 0.8915391564369202,
+              "right_ankle": 0.9186634421348572
+            }
+          },
+          {
+            "frame": 1009,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1110,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          },
+          {
+            "frame": 1210,
+            "detected_poses": 0,
+            "critical_landmark_visibility": {}
+          }
+        ]
+      }
+    ]
+  }
+}

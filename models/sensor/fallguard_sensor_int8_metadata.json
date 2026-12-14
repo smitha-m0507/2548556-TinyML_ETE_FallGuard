@@ -1,0 +1,54 @@
+{
+  "model_name": "FallGuard sensor fall detector",
+  "format": "TensorFlow Lite",
+  "quantization": "full integer INT8",
+  "input_tensor": {
+    "name": "serving_default_sensor_sequence:0",
+    "dtype": "int8",
+    "shape": [
+      1,
+      3000,
+      3
+    ],
+    "scale": 0.07556993514299393,
+    "zero_point": 0
+  },
+  "output_tensor": {
+    "name": "StatefulPartitionedCall_1:0",
+    "dtype": "int8",
+    "shape": [
+      1,
+      1
+    ],
+    "scale": 0.00390625,
+    "zero_point": -128
+  },
+  "input_normalization": {
+    "mean": [
+      -0.03499843552708626,
+      0.19675111770629883,
+      -0.01704580709338188
+    ],
+    "standard_deviation": [
+      0.41511839628219604,
+      0.8399909138679504,
+      0.4858238101005554
+    ],
+    "fitted_on": "train"
+  },
+  "feature_names": [
+    "x_axis",
+    "y_axis",
+    "z_axis"
+  ],
+  "label_mapping": {
+    "0": "NON-FALL",
+    "1": "FALL"
+  },
+  "classification_threshold": 0.5,
+  "int8_threshold_code_at_0_5": 0,
+  "calibration_recordings": 514,
+  "calibration_source": "training split only",
+  "test_unit": "whole recording",
+  "model_sha256": "0abc496b9117e0851d219a7283e79209d45fa30da9ea6ddeb150db549c49e432"
+}

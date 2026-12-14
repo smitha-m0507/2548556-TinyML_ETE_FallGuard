@@ -1,0 +1,59 @@
+{
+  "threshold": 0.5,
+  "test_recordings": 125,
+  "class_counts": {
+    "non_fall": 95,
+    "fall": 30
+  },
+  "accuracy": 0.968,
+  "precision": 0.90625,
+  "recall": 0.9666666666666667,
+  "f1_score": 0.9354838709677419,
+  "specificity": 0.968421052631579,
+  "roc_auc": 0.9915789473684211,
+  "confusion_matrix": {
+    "labels": [
+      "NON-FALL",
+      "FALL"
+    ],
+    "rows_true_columns_predicted": [
+      [
+        92,
+        3
+      ],
+      [
+        1,
+        29
+      ]
+    ],
+    "true_negative": 92,
+    "false_positive": 3,
+    "false_negative": 1,
+    "true_positive": 29
+  },
+  "false_negative_cases": [
+    {
+      "recording_id": "UMAFall_Subject_07_Fall_backwardFall_1_2016-06-13_18-37-28",
+      "participant_id": "Subject_07",
+      "fall_probability": 0.03488913178443909
+    }
+  ],
+  "model": "models\\sensor\\fall_detection_1dcnn.keras",
+  "input_shape": [
+    3000,
+    3
+  ],
+  "trainable_parameters": 8801,
+  "model_size_bytes": 159409,
+  "epochs_completed": 33,
+  "class_weights": {
+    "0": 0.6871657754010695,
+    "1": 1.8357142857142856
+  },
+  "random_seed": 42,
+  "best_epoch": 25,
+  "best_training_loss": 0.06469837576150894,
+  "best_validation_loss": 0.09514004737138748,
+  "best_training_accuracy": 0.9766536951065063,
+  "best_validation_accuracy": 0.9719626307487488
+}

@@ -1,0 +1,88 @@
+{
+  "source_directory": "dataset\\raw\\UMAFall_Dataset_corrected_version",
+  "sensor_type": 0,
+  "sensor_id": 0,
+  "feature_names": [
+    "x_axis",
+    "y_axis",
+    "z_axis"
+  ],
+  "target_timesteps": 3000,
+  "label_mapping": {
+    "FALSE": 0,
+    "TRUE": 1
+  },
+  "label_granularity": "recording",
+  "window_policy": "one full recording per sequence",
+  "timestamp_unit": "not specified in source header; used only for ordering/interpolation",
+  "normalization": "per-feature standardization fit on training recordings only",
+  "split_method": "participant-disjoint; stratified by participant label presence",
+  "random_seeds": {
+    "test_split": 0,
+    "validation_split": 100
+  },
+  "total_recordings": 746,
+  "total_participants": 19,
+  "class_counts": {
+    "non_fall": 538,
+    "fall": 208
+  },
+  "splits": {
+    "train": {
+      "recordings": 514,
+      "participants": [
+        "Subject_01",
+        "Subject_02",
+        "Subject_04",
+        "Subject_06",
+        "Subject_09",
+        "Subject_10",
+        "Subject_13",
+        "Subject_15",
+        "Subject_16",
+        "Subject_18",
+        "Subject_19"
+      ],
+      "class_counts": {
+        "non_fall": 374,
+        "fall": 140
+      }
+    },
+    "validation": {
+      "recordings": 107,
+      "participants": [
+        "Subject_03",
+        "Subject_11",
+        "Subject_14",
+        "Subject_17"
+      ],
+      "class_counts": {
+        "non_fall": 69,
+        "fall": 38
+      }
+    },
+    "test": {
+      "recordings": 125,
+      "participants": [
+        "Subject_05",
+        "Subject_07",
+        "Subject_08",
+        "Subject_12"
+      ],
+      "class_counts": {
+        "non_fall": 95,
+        "fall": 30
+      }
+    }
+  },
+  "normalization_mean": [
+    -0.03499843552708626,
+    0.19675111770629883,
+    -0.01704580709338188
+  ],
+  "normalization_standard_deviation": [
+    0.41511839628219604,
+    0.8399909138679504,
+    0.4858238101005554
+  ]
+}
